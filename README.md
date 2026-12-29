@@ -441,17 +441,23 @@ Built in three tools on the same dataset:
 |---|---|---|
 | 👥 HR Analytics: Attrition, Workforce & Compensation | SQL Server + Power BI | [hr-analytics-attrition-sql-powerbi](https://github.com/shivanand-Mathapati-Analyst/hr-attrition-analytics-sql-powerbi) |
 
+### 🛒 MIS Executive Reporting System: theLook eCommerce
+
+| Project | Tool | Link |
+|---|---|---|
+| 📗 MIS Executive Reporting System | Excel | [excel-mis-executive-reporting-system](https://github.com/shivanand-Mathapati-Analyst/excel-mis-executive-reporting-system) |
+| 📊 MIS Executive Reporting System | Power BI | [powerbi-mis-executive-reporting-system](https://github.com/shivanand-Mathapati-Analyst/excel-mis-executive-reporting-system)|
+
 ---
 
 
 ## 👤 Author
 
-**Shivanand S. Mathapati**
+**Shivanand S Mathapati**
 
-
-- 🌐 Portfolio: 
-- 💼 LinkedIn: 
-- ✉️ Email: 
+- 💼 LinkedIn: [shivanand-s-mathapati](https://www.linkedin.com/in/shivanand-s-mathapati/)
+- ✉️ Email: shivanandmathapati350@gmail.com
+- 🐙 GitHub: [shivanand-Mathapati-Analyst](https://github.com/shivanand-Mathapati-Analyst)
 
 ---
 
